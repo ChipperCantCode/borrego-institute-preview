@@ -2,10 +2,10 @@
 
 A static mockup of an improved [borregoinstituteforlivingdesign.org](https://borregoinstituteforlivingdesign.org/) for Dr. Tamsin Woolley-Barker, built only from the site's public content.
 
-- `index.html` home, `lab.html`, `organizations.html`, `visit.html`, `about.html`
+- `index.html` home, `lab.html`, `organizations.html`, `visit.html`, `about.html`, `donate.html` (wish list), all in the night look inspired by coevcon.com
+- `wishlist.js`: the one place to edit the wish list
+- `classic/`: the earlier daytime version, kept for comparison
 - `notes.html`: what changed and why, and which wording is a guess
-- `donate.html` (and `dusk/donate.html`): donation page with a wish list. Edit the list in `wishlist.js`; items are examples
-- `dusk/`: an alternate home page in a dusk style (hand-drawn desert scene, carved-capital type), inspired by coevcon.com
-- Photos load from the live Squarespace site.
-
-Sibling preview: [teeming-together-preview](https://github.com/ChipperCantCode/teeming-together-preview).
+- `assets/living.css` + `assets/sky.js`: the shared design system and moving sky (identical copies live in teemlab-preview). `style.css` just loads `assets/living.css`.
+- `assets/img/`: drop painted art here. `assets/img/README.md` has the prompts, sizes and exact filenames.
+- Photos load from the live Squarespace site. `dusk/` now forwards to the main pages.

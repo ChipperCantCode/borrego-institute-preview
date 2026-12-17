@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Give to the BILD · Wish List · Preview</title>
+<meta name="description" content="Help build the Borrego Institute for Living Design. Give toward a specific need on our wish list, or give where it's needed most.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+<style>
+#wishes,#give{scroll-margin-top:80px}
+/* Wish list page styles. Uses the site's shared colour variables, with fallbacks. */
+.wish-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+.wish{background:var(--card,#fffdf9);border:1px solid var(--line,#e7dccb);border-radius:16px;padding:20px 22px 22px;display:flex;flex-direction:column}
+.wish-top{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.wish-tag{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sage,#5d7a5a)}
+.wish-hot{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 9px;border-radius:999px;background:var(--gold,#e9b440);color:#2b2926}
+.wish h3{font-size:22px;margin:2px 0 8px}
+.wish p{margin:0 0 12px;color:var(--muted,#5e564d);font-size:16px}
+.wish .wish-cost{font-family:Georgia,serif;font-size:22px;font-weight:700;color:inherit;margin:auto 0 8px}
+.wish .wish-cost small{font-family:system-ui,sans-serif;font-size:13px;font-weight:400;color:var(--muted,#5e564d)}
+.wish-bar{height:8px;border-radius:99px;background:var(--line,#e7dccb);overflow:hidden}
+.wish-bar span{display:block;height:100%;background:var(--sage,#5d7a5a);border-radius:99px}
+.wish .wish-raised{font-size:13px;margin:6px 0 0}
+.wish-give{margin-top:14px;border:2px solid currentColor;background:transparent;color:inherit;font:inherit;font-weight:700;font-size:15px;padding:10px 18px;border-radius:999px;cursor:pointer}
+.wish-give:hover{background:var(--gold,#e9b440);border-color:var(--gold,#e9b440);color:#2b2926}
+.example-flag{display:inline-block;background:#fff3cd;color:#6b4b12;border:1px dashed #c9a227;border-radius:10px;padding:8px 14px;font-size:14px;margin:0 0 22px}
+.give-box{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start}
+.give-form{background:var(--card,#fffdf9);color:var(--ink,#2a2724);border:1px solid var(--line,#e7dccb);border-radius:18px;padding:24px}
+.give-form label{display:block;font-weight:700;font-size:15px;margin:14px 0 6px}
+.give-form input{width:100%;font:inherit;padding:11px 14px;border:1px solid var(--line,#e7dccb);border-radius:10px;background:#fff;color:#2a2724}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font:inherit;font-weight:700;padding:9px 16px;border-radius:999px;border:2px solid var(--line,#e7dccb);background:transparent;color:inherit;cursor:pointer}
+.chip[aria-pressed="true"]{border-color:var(--clay,#9c4426);background:var(--clay,#9c4426);color:#fff}
+.give-form .btn{width:100%;margin-top:18px;border:0;cursor:pointer;font-family:inherit}
+.give-note{margin:14px 0 0;padding:12px 14px;border-radius:10px;background:#fff3cd;color:#6b4b12;font-size:15px}
+.give-small{font-size:13px;color:var(--muted,#5e564d);margin:12px 0 0}
+@media (max-width:760px){.give-box{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="draft">Older daytime version, kept for comparison. <a href="../">See the new night look</a> · <a href="../notes.html">Notes</a></div>
+<header class="site"><div class="wrap">
+  <a class="wordmark" href="index.html" aria-label="Borrego Institute for Living Design, home"><small>Borrego Institute for</small><span>Living Design</span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav" onclick="var n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">Menu</button>
+  <nav class="main" id="nav"><a href="index.html">Home</a><a href="lab.html">Living Design Lab</a><a href="organizations.html">For Organizations</a><a href="visit.html">Visit &amp; Stay</a><a href="about.html">About</a><a class="donate" href="donate.html" aria-current="page">Donate</a></nav>
+</div></header>
+<main>
+
+<div class="wrap">
+ <div class="hero">
+  <div>
+   <p class="eyebrow">Give to the BILD &middot; a 501(c)(3) nonprofit</p>
+   <h1>Help raise the BILD.</h1>
+   <p class="sub">The BILD is being built by hand on 86 acres of desert. Pick something on our wish list and give toward it, or give where it&rsquo;s needed most.</p>
+   <div class="btns"><a class="btn" href="#wishes">See the wish list</a><a class="btn ghost" href="#give">Give any amount</a></div>
+  </div>
+  <figure class="photo" style="margin:0"><img src="https://images.squarespace-cdn.com/content/v1/623bc1e8dbd1e3318fa7b790/d5b92e6c-4396-47fb-94d4-927d39ac043a/IMG_4758.jpg?format=1000w" alt="The BILD property in the Borrego desert"></figure>
+ </div>
+</div>
+
+<section class="alt" id="wishes"><div class="wrap">
+ <h2>Our wish list</h2>
+ <p class="lead">Each gift goes to one real thing. When an item is fully funded, we&rsquo;ll mark it done and share a photo.</p>
+ <p class="example-flag"><b>Example items.</b> Myst and Tamsin: swap in your real list, costs and totals.</p>
+ <div class="wish-grid" id="wish-list"><noscript><p>Turn on JavaScript to see the wish list.</p></noscript></div>
+</div></section>
+
+<section id="give"><div class="wrap give-box">
+ <div>
+  <h2>Give any amount</h2>
+  <p class="lead">Not sure what to pick? Gifts left open go where they&rsquo;re needed most, including BILD Fellowships for people who couldn&rsquo;t otherwise join a Lab.</p>
+  <ul class="list">
+   <li>The BILD is a 501(c)(3) nonprofit, so gifts may be tax-deductible. <span class="pill">EIN goes here</span></li>
+   <li>You&rsquo;ll get an emailed receipt for your records.</li>
+   <li>Prefer to mail a check or give stock? <a href="mailto:bioinspireme@gmail.com?subject=Giving%20to%20the%20BILD">Email us</a>.</li>
+  </ul>
+ </div>
+ <form class="give-form" id="give-form">
+  <label>Choose an amount</label>
+  <div class="chips">
+   <button type="button" class="chip" data-amt="25" aria-pressed="false">$25</button>
+   <button type="button" class="chip" data-amt="50" aria-pressed="true">$50</button>
+   <button type="button" class="chip" data-amt="100" aria-pressed="false">$100</button>
+   <button type="button" class="chip" data-amt="250" aria-pressed="false">$250</button>
+  </div>
+  <label for="give-amount">Or type an amount ($)</label>
+  <input id="give-amount" type="number" min="1" step="1" value="50" inputmode="numeric">
+  <label for="give-for">Toward (optional)</label>
+  <input id="give-for" type="text" placeholder="Where it's needed most">
+  <button class="btn" type="submit">Give</button>
+  <p class="give-note" id="give-note" role="status" hidden></p>
+  <p class="give-small">Preview: this button doesn&rsquo;t take payments. On the real site it would open Squarespace&rsquo;s donation checkout or a giving service.</p>
+ </form>
+</div></section>
+
+<section class="dark"><div class="wrap">
+ <h2>Give things, or give time</h2>
+ <p class="lead">Some of the most useful gifts aren&rsquo;t money. If you have any of these to give or lend, we&rsquo;d love to hear from you.</p>
+ <ul class="list" id="inkind-list"></ul>
+ <p style="margin-top:22px"><a class="btn gold" href="mailto:bioinspireme@gmail.com?subject=I%20can%20help%20at%20the%20BILD">Offer something</a></p>
+</div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>The BILD</h4><p style="margin:0">A 501(c)(3) field school for Living Design on 86 acres beside Anza-Borrego Desert State Park, Borrego Springs, California.</p></div>
+    <div><h4>Explore</h4><ul><li><a href="lab.html">Living Design Lab</a></li><li><a href="organizations.html">For organizations</a></li><li><a href="visit.html">Visit &amp; stay</a></li><li><a href="about.html">About the BILD</a></li><li><a href="donate.html">Give &amp; wish list</a></li></ul></div>
+    <div><h4>Family of sites</h4><ul><li><a href="https://www.skool.com/teemingtogether/about">Teeming Together</a> (free community)</li><li><a href="https://teemlab.com">TEEMLab</a> (companies &amp; teams)</li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="mailto:bioinspireme@gmail.com">bioinspireme@gmail.com</a></li><li>Borrego Springs, CA</li></ul></div>
+  </div>
+  <p class="fine">Preview built from publicly visible content on borregoinstituteforlivingdesign.org. Wish list items are examples. Photos load from the live site.</p>
+</div></footer>
+<script src="../wishlist.js"></script>
+</body>
+</html>

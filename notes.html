@@ -58,7 +58,29 @@ a{color:#9c4426}.guess{background:#fff1d6;padding:1px 6px;border-radius:6px;font
 <li><b>"Donate" goes to a GoFundMe titled TEEMwithLife.</b> A donor may not recognize that as BILD. If she has an EIN, showing it on the About page builds trust for a 501(c)(3).</li>
 </ul>
 
-<h2 id="dusk">Dusk direction (<a href="dusk/index.html">dusk/</a>)</h2>
+<h2 id="night">December 16: the night look is now the main version</h2>
+<p>Chipper asked for something much closer to coevcon.com: dark all the way through, with a hero that moves. So the dark style is now the home page, and the earlier light version is kept at <a href="classic/">classic/</a> for comparison.</p>
+<ul>
+<li><b>A moving sky behind every page.</b> A slowly drifting magenta and violet nebula, twinkling stars, a few four-point sparkles and the occasional shooting star. It's drawn live in code (WebGL), so it costs no image downloads.</li>
+<li><b>A layered hero.</b> Mountains, moon, sun and ocotillo sit on separate layers that slide at different speeds when you scroll or move the mouse (parallax). Glowing pollen drifts upward and the ocotillo sway. The BILD version is a dark-sky night with the Milky Way and a bighorn ram on the ridge.</li>
+<li><b>coevcon-style details.</b> A decorative carved title (Cinzel Decorative), Cinzel headings, EB Garamond text, spaced-caps labels, arched gold frames with a sparkle on top, sparkle dividers, numbered questions, pill buttons, and sections that fade in as you scroll.</li>
+<li><b>Ready for painted art.</b> Chipper's image helper (Dot) can make the hero paintings. Drop a file with the right name into <code>assets/img/</code> and it replaces the drawn scene automatically. Prompts, sizes and filenames are in <code>assets/img/README.md</code>.</li>
+<li><b>Gentle on phones and on people.</b> The animation runs at about 30 frames a second, pauses when the tab is hidden, and stops completely for anyone whose phone or computer is set to reduce motion. Without WebGL, a still painted gradient shows instead.</li>
+<li><b>One shared design system.</b> <code>assets/living.css</code> and <code>assets/sky.js</code> are identical in the TEEMLab and BILD previews, so they look like one family.</li>
+</ul>
+<h2 id="donate">Donation and wish list page (<a href="donate.html">night</a> · <a href="classic/donate.html">daytime</a>)</h2>
+<p>Tamsin passed along that her friend Myst wants a donation page for the BILD with a list of wants. This is a mockup of that idea.</p>
+<ul>
+<li><b>Every wish list item is an example.</b> Shade sails, a solar battery, bedding for the safari tents and so on are guesses at what a desert field school needs. The costs and "raised so far" numbers are made up. Myst and Tamsin should replace them.</li>
+<li><b>One list, two looks.</b> The items live in one file, <code>wishlist.js</code>. Change it once and both the night page and the older daytime page update.</li>
+<li><b>"Give toward this"</b> fills in the gift form below with that item, so a donor's money is tied to something concrete. People give more readily to a named thing than to a general fund.</li>
+<li><b>No money moves here.</b> The Give button only shows a note. On her real Squarespace site, the same layout could use Squarespace's own <a href="https://pros.squarespace.com/blog/donations">Donation block</a>, or an embedded form from a giving service such as Givebutter, Donorbox or Zeffy.</li>
+<li><b>Give things or time.</b> A short list of in-kind gifts (tools, tables, volunteer skills) with one email button.</li>
+<li><b>The nav "Donate" button now points to this page</b> instead of straight to the GoFundMe titled TEEMwithLife, which a donor might not connect with the BILD.</li>
+<li><b>Still needed from Tamsin:</b> the BILD's EIN for the tax-deductible line, the real wish list, and how she wants to take payments.</li>
+</ul>
+
+<h2 id="dusk">Dusk direction, December 14 (now replaced by the night look above)</h2>
 <p>A second look for the home page, borrowing techniques from coevcon.com, a site Chipper loved. We borrowed only techniques, not its art, logo or text:</p>
 <ul>
 <li><b>A painted full-screen scene.</b> Instead of AI art, it's a hand-drawn SVG of the Borrego desert at dusk: layered ridges, a setting sun, a crescent moon, dark-sky stars, and ocotillo in bloom. It's light, sharp at any size, and original. Real photos of the land could replace it later.</li>
